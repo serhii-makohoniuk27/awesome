@@ -1,6 +1,6 @@
 {% load static %}
 <div class="flex items-center gap-4 [&>a:hover]:underline">
-    {% if post.like.count %}
+    {% if post.likes.count %}
         <div class="flex items-center gap-1">
             {% if user in post.likes.all %}
                 <img class="w-5 -mt-1" src="{% static 'images/fireheart_red.svg' %}">
